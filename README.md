@@ -2,9 +2,8 @@
 
 A Connect Four AI built with minimax search, extended with alpha-beta pruning, move ordering, iterative deepening and a redesigned evaluation function, then measured across about 7,700 benchmark games.
 
-**[▶ Play against the AI](#)** · **[Results notebook](notebooks/connect_four_analysis.ipynb)** · **[Original class project](notebooks/original_class_project.ipynb)**
+**[▶ Play against the AI](https://pranav-connect-four.streamlit.app/)** · **[Results notebook](notebooks/connect_four_analysis.ipynb)** · **[Original class project](notebooks/original_class_project.ipynb)**
 
-<!-- Replace the # in "Play against the AI" with your Streamlit Community Cloud link once deployed. -->
 
 ## Highlights
 
